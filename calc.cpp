@@ -1,34 +1,18 @@
+
 #include <iostream>
 using namespace std;
 
-int main() {
-    double num1, num2;
-    char op;
+int main()
+{
+    int a, b;
 
-    cout << "Enter first number: ";
-    cin >> num1;
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
 
-    cout << "Enter operator (+, -, *, /): ";
-    cin >> op;
-
-    cout << "Enter second number: ";
-    cin >> num2;
-
-    if (op == '+') {
-        cout << "Result: " << num1 + num2 << endl;
-    } else if (op == '-') {
-        cout << "Result: " << num1 - num2 << endl;
-    } else if (op == '*') {
-        cout << "Result: " << num1 * num2 << endl;
-    } else if (op == '/') {
-        if (num2 != 0) {
-            cout << "Result: " << num1 / num2 << endl;
-        } else {
-            cout << "Error: Cannot divide by zero!" << endl;
-        }
-    } else {
-        cout << "Invalid operator!" << endl;
-    }
+    cout << "Addition = " << a + b << endl;
+    cout << "Subtraction = " << a - b << endl;
+    cout << "Multiplication = " << a * b << endl;
+    cout << "Division = " << (float)a / b << endl;
 
     return 0;
 }
